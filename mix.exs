@@ -35,7 +35,7 @@ defmodule Slack.MixProject do
   # Run "mix help deps" to learn about dependencies.
   defp deps do
     [
-      {:req, "~> 0.3.0"},
+      {:req, "~> 0.5.0"},
       {:websockex, "~> 0.4.3"},
       {:ex_doc, "~> 0.27", only: :dev, runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
